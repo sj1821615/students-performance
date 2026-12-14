@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Graph</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>Student Performance Graph</h1>
+
+    <canvas id="performanceChart"></canvas>
+
+    <script>
+        const ctx = document.getElementById('performanceChart');
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Maths', 'Science', 'English', 'Computer'],
+                datasets: [{
+                    label: 'Student Marks',
+                    data: [85, 90, 78, 95],
+                    backgroundColor: 'skyblue'
+                }]
+            },
+            options: {
+                responsive: true
+            }
+        });
+    </script>
+
+</body>
+</html>

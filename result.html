@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Performance Result</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 40px 15px;
+            text-align: center;
+        }
+
+        .result-card {
+            background: white;
+            max-width: 550px;
+            margin: 50px auto;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #234e70;
+        }
+
+        .success {
+            color: green;
+            font-weight: bold;
+        }
+
+        .marks {
+            color: #2563eb;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .status {
+            background: #e0f2fe;
+            padding: 15px;
+            border-radius: 8px;
+            color: #075985;
+            font-weight: bold;
+        }
+
+        a {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 20px;
+            background: #234e70;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+        }
+
+        a:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="result-card">
+
+    <h1>Student Performance Result</h1>
+
+    <p class="success">
+        Prediction Completed Successfully!
+    </p>
+
+    <h3>Student Name: {{ name }}</h3>
+
+    <h2>Your Predicted Marks</h2>
+
+    <div class="marks">{{ prediction }}%</div>
+
+    <h3>Performance Status</h3>
+
+    <div class="status">{{ status }}</div>
+
+    <br>
+
+    <a href="/">Go Back to Home</a>
+
+    <a href="/graph">View Performance Graph</a>
+
+</div>
+
+</body>
+</html>

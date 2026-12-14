@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Student Performance</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background: #f0f4f8; }
+.navbar { background: #1a2a4a; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; }
+.navbar .logo { color: white; font-weight: bold; font-size: 20px; }
+.navbar a { color: white; text-decoration: none; margin-left: 22px; font-size: 15px; }
+.navbar a:hover { color: #f1c40f; }
+.header { text-align: center; padding: 30px 20px 10px; }
+.header h1 { color: #234e70; font-size: 32px; }
+.header p { color: #666; margin-top: 8px; }
+.cards { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; padding: 20px; }
+.card { background: white; padding: 22px; border-radius: 12px; width: 220px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.card h2 { font-size: 32px; margin: 8px 0; }
+.card p { color: #666; font-size: 14px; }
+.blue { border-top: 5px solid #234e70; } .blue h2 { color: #234e70; }
+.green { border-top: 5px solid #27ae60; } .green h2 { color: #27ae60; }
+.yellow { border-top: 5px solid #f1c40f; } .yellow h2 { color: #d4a400; }
+.red { border-top: 5px solid #e74c3c; } .red h2 { color: #e74c3c; }
+.charts { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; padding: 10px 20px 30px; }
+.chart-box { background: white; padding: 22px; border-radius: 12px; width: 480px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.chart-box h3 { color: #234e70; margin-bottom: 15px; text-align: center; }
+.insight { max-width: 1000px; margin: 0 auto 30px; background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.insight h3 { color: #234e70; margin-bottom: 12px; }
+.insight li { line-height: 1.9; color: #555; font-size: 15px; margin-left: 18px; }
+</style>
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">🎓 Student Predictor</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/graph">View Graph</a>
+        <a href="/about">About</a>
+    </div>
+</div>
+
+<div class="header">
+    <h1>📊 Student Performance Dashboard</h1>
+    <p>Total Student Performance Overview & Analysis</p>
+</div>
+
+<div class="cards">
+    <div class="card blue"><p>👥 Total Students</p><h2>120</h2><p>Analyzed Students</p></div>
+    <div class="card green"><p>🌟 Excellent</p><h2>45</h2><p>Above 85% Marks</p></div>
+    <div class="card yellow"><p>👍 Good</p><h2>52</h2><p>60% - 85% Marks</p></div>
+    <div class="card red"><p>⚠️ Needs Improvement</p><h2>23</h2><p>Below 60% Marks</p></div>
+</div>
+
+<div class="cards">
+    <div class="card blue"><p>📈 Average Marks</p><h2>72.5%</h2><p>Overall Average</p></div>
+    <div class="card blue"><p>📚 Avg Study Hours</p><h2>5.2 hrs</h2><p>Per Day</p></div>
+    <div class="card blue"><p>✅ Avg Attendance</p><h2>82%</h2><p>Overall Attendance</p></div>
+</div>
+
+<div class="charts">
+    <div class="chart-box">
+        <h3>Performance Distribution</h3>
+        <canvas id="pieChart"></canvas>
+    </div>
+    <div class="chart-box">
+        <h3>Study Hours vs Marks</h3>
+        <canvas id="barChart"></canvas>
+    </div>
+    <div class="chart-box">
+        <h3>Attendance vs Marks</h3>
+        <canvas id="lineChart"></canvas>
+    </div>
+    <div class="chart-box">
+        <h3>Subject-wise Average</h3>
+        <canvas id="subjectChart"></canvas>
+    </div>
+</div>
+
+<div class="insight">
+    <h3>💡 Key Insights</h3>
+    <ul>
+        <li>Jo students <b>5+ hours</b> padhte hai, unke marks <b>75%+</b> hai.</li>
+        <li><b>85%+</b> attendance wale students Mostly <b>Excellent</b> category me hai.</li>
+        <li><b>7-8 hours</b> sleep lene wale students ka focus aur performance better hai.</li>
+        <li>23 students ko <b>Needs Improvement</b> me extra guidance ki zaroorat hai.</li>
+    </ul>
+</div>
+
+<script>
+new Chart(document.getElementById('pieChart'), { type: 'doughnut', data: { labels: ['Excellent','Good','Needs Improvement'], datasets: [{ data: [45,52,23], backgroundColor: ['#27ae60','#f1c40f','#e74c3c'] }] } });
+new Chart(document.getElementById('barChart'), { type: 'bar', data: { labels: ['1-2 hrs','3-4 hrs','5-6 hrs','7+ hrs'], datasets: [{ label: 'Avg Marks', data: [52,65,78,88], backgroundColor: '#234e70' }] }, options: { scales: { y: { beginAtZero: true, max: 100 } } } });
+new Chart(document.getElementById('lineChart'), { type: 'line', data: { labels: ['50%','60%','70%','80%','90%+'], datasets: [{ label: 'Avg Marks', data: [48,58,68,78,89], borderColor: '#27ae60', fill: false, tension: 0.3 }] }, options: { scales: { y: { beginAtZero: true, max: 100 } } } });
+new Chart(document.getElementById('subjectChart'), { type: 'bar', data: { labels: ['Maths','Science','English','Social'], datasets: [{ label: 'Avg Marks', data: [74,71,78,68], backgroundColor: ['#234e70','#2c7fb8','#27ae60','#f1c40f'] }] }, options: { scales: { y: { beginAtZero: true, max: 100 } } } });
+</script>
+
+</body>
+</html>

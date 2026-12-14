@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Project - Student Performance Prediction</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background: #f0f4f8; color: #333; }
+.navbar { background: #1a2a4a; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; }
+.navbar .logo { color: white; font-weight: bold; font-size: 20px; }
+.navbar a { color: white; text-decoration: none; margin-left: 22px; font-size: 15px; }
+.navbar a:hover { color: #f1c40f; }
+.hero { background: linear-gradient(135deg, #234e70, #2c7fb8); color: white; text-align: center; padding: 45px 20px; }
+.hero h1 { font-size: 34px; margin-bottom: 10px; }
+.hero p { font-size: 16px; opacity: 0.9; max-width: 650px; margin: auto; }
+.container { max-width: 900px; margin: 25px auto; padding: 0 20px 30px; }
+.box { background: white; padding: 28px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.box h2 { color: #234e70; margin-bottom: 12px; font-size: 22px; }
+.box p, .box li { font-size: 15.5px; line-height: 1.8; color: #555; }
+.box ul { margin-left: 20px; }
+.tech { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 10px; }
+.tech span { background: #eaf2f8; color: #234e70; padding: 8px 16px; border-radius: 20px; font-weight: bold; font-size: 14px; }
+.btn { display: inline-block; background: #234e70; color: white; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: bold; margin: 5px; }
+.btn-yellow { background: #f1c40f; color: #1a2a4a; }
+.center { text-align: center; }
+.footer { text-align: center; padding: 20px; color: #888; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="navbar">
+    <div class="logo">🎓 Student Predictor</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/#predict-form">Predict</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/graph">View Graph</a>
+        <a href="/about">About Project</a>
+    </div>
+</div>
+<div class="hero">
+    <h1>About Our Project</h1>
+    <p>Student Performance Prediction - Machine Learning based smart system to predict and improve student results.</p>
+</div>
+<div class="container">
+    <div class="box">
+        <h2>📖 1. Project Introduction</h2>
+        <p>Student Performance Prediction is a Machine Learning based web application developed using Python, Flask, HTML and CSS. This project predicts a student's future performance based on their Study Hours, Attendance, Previous Marks and Sleep Hours.</p>
+        <p style="margin-top:10px;">It helps students, teachers and parents to understand academic performance in advance and take timely steps to improve results. The system also shows graphs and a dashboard for easy analysis.</p>
+    </div>
+    <div class="box">
+        <h2>❓ 2. Problem Statement</h2>
+        <p>Many students fail or get low marks because they don't know their performance level in advance. Teachers also face difficulty in identifying which students need extra help.</p>
+        <ul>
+            <li>Students don't get early warning about poor performance.</li>
+            <li>Teachers can't easily track weak students.</li>
+            <li>No simple tool to analyze study habits and attendance together.</li>
+        </ul>
+        <p style="margin-top:10px;">Our project solves this problem by predicting performance early using Machine Learning.</p>
+    </div>
+    <div class="box">
+        <h2>🎯 3. Project Objectives</h2>
+        <ul>
+            <li>To predict student performance using academic data.</li>
+            <li>To help students improve their study habits and attendance.</li>
+            <li>To help teachers identify Excellent, Good and Needs Improvement students.</li>
+            <li>To show performance through graphs and dashboard for better understanding.</li>
+            <li>To provide a simple, user-friendly web application for everyone.</li>
+        </ul>
+    </div>
+    <div class="box">
+        <h2>💻 4. Technologies Used</h2>
+        <div class="tech">
+            <span>Python</span><span>Flask</span><span>HTML</span><span>CSS</span><span>Machine Learning</span><span>Matplotlib</span><span>Chart.js</span><span>VS Code</span>
+        </div>
+        <p style="margin-top:12px;"><b>Frontend:</b> HTML, CSS, Chart.js | <b>Backend:</b> Python, Flask | <b>ML & Graphs:</b> Scikit-Learn, Matplotlib</p>
+    </div>
+    <div class="box">
+        <h2>🤖 5. Machine Learning Algorithm</h2>
+        <p>We used <b>Linear Regression</b> algorithm for prediction. It learns the relationship between input features and marks from past student data.</p>
+        <ul>
+            <li><b>Input Features:</b> Study Hours, Attendance (%), Previous Marks, Sleep Hours</li>
+            <li><b>Output:</b> Predicted Marks (%)</li>
+            <li><b>Training:</b> Model is trained on student dataset</li>
+            <li><b>Result:</b> Excellent (85%+), Good (60-85%), Needs Improvement (Below 60%)</li>
+        </ul>
+        <p style="margin-top:10px;"><b>Example:</b> If Study Hours = 5, Attendance = 85%, Previous Marks = 75, Sleep = 7 hrs → Predicted Marks ≈ 75.84% (Good)</p>
+    </div>
+    <div class="box">
+        <h2>🚀 6. Future Scope</h2>
+        <ul>
+            <li>Login system for Students and Teachers.</li>
+            <li>Real student database to store all predictions.</li>
+            <li>More advanced algorithms like Random Forest, Decision Tree.</li>
+            <li>Personalized study suggestions for each student.</li>
+            <li>Mobile App version of this project.</li>
+            <li>Subject-wise detailed prediction.</li>
+        </ul>
+    </div>
+    <div class="center">
+        <a class="btn" href="/">Back to Home</a>
+        <a class="btn btn-yellow" href="/dashboard">View Dashboard →</a>
+    </div>
+</div>
+<div class="footer">© 2026 Student Performance Prediction | Mini Project</div>
+</body>
+</html>

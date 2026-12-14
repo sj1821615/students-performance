@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Performance Prediction</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background: #f0f4f8; color: #333; }
+.navbar { background: #1a2a4a; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; }
+.navbar .logo { color: white; font-weight: bold; font-size: 20px; }
+.navbar a { color: white; text-decoration: none; margin-left: 22px; font-size: 15px; }
+.navbar a:hover { color: #f1c40f; }
+.hero { background: linear-gradient(135deg, #234e70, #2c7fb8); color: white; text-align: center; padding: 50px 20px; }
+.hero h1 { font-size: 36px; margin-bottom: 10px; }
+.hero p { font-size: 17px; opacity: 0.9; max-width: 600px; margin: auto; }
+.hero-btn { display: inline-block; margin-top: 20px; background: #f1c40f; color: #1a2a4a; padding: 12px 28px; border-radius: 25px; text-decoration: none; font-weight: bold; }
+.features { display: flex; gap: 20px; justify-content: center; padding: 30px 20px; flex-wrap: wrap; }
+.card { background: white; padding: 25px; border-radius: 12px; width: 260px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.card h3 { color: #234e70; margin: 10px 0; }
+.card p { font-size: 14px; color: #666; line-height: 1.6; }
+.main-box { display: flex; gap: 25px; max-width: 1000px; margin: 10px auto 40px; padding: 0 20px; flex-wrap: wrap; justify-content: center; }
+.form-card { background: white; padding: 30px; border-radius: 12px; width: 480px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.form-card h2 { color: #234e70; margin-bottom: 18px; text-align: center; }
+.form-card label { font-weight: 600; font-size: 14px; }
+.form-card input { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #ddd; border-radius: 8px; font-size: 15px; }
+.form-card button { width: 100%; padding: 13px; background: #234e70; color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; font-weight: bold; }
+.form-card button:hover { background: #1a3a54; }
+.info-card { background: white; padding: 30px; border-radius: 12px; width: 380px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.info-card h2 { color: #234e70; margin-bottom: 15px; }
+.info-card p, .info-card li { font-size: 15px; line-height: 1.8; color: #555; }
+.info-card ul { margin-left: 18px; }
+.footer { text-align: center; padding: 20px; color: #888; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="navbar">
+    <div class="logo">🎓 Student Predictor</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/#predict-form">Predict</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/graph">View Graph</a>
+        <a href="/about">About Project</a>
+    </div>
+</div>
+<div class="hero">
+    <h1>Student Performance Prediction</h1>
+    <p>Machine Learning based system to predict student performance using Study Hours, Attendance, Previous Marks & Sleep Hours.</p>
+    <a class="hero-btn" href="#predict-form">Predict Now →</a>
+</div>
+<div class="features">
+    <div class="card"><div style="font-size:32px;">📊</div><h3>Smart Prediction</h3><p>ML model predicts your expected performance instantly based on your academic data.</p></div>
+    <div class="card"><div style="font-size:32px;">📈</div><h3>Visual Graph</h3><p>Understand your performance trend with easy-to-read graphs and analysis.</p></div>
+    <div class="card"><div style="font-size:32px;">🎯</div><h3>Improve Score</h3><p>Get insights to improve study habits, attendance and overall results.</p></div>
+</div>
+<div class="main-box">
+    <div class="form-card" id="predict-form">
+        <h2>Enter Your Details</h2>
+        <form action="/predict" method="POST">
+            <label>Student Name:</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+            <label>Study Hours (per day):</label>
+            <input type="number" name="study_hours" placeholder="e.g. 5" required>
+            <label>Attendance (%):</label>
+            <input type="number" name="attendance" placeholder="e.g. 85" required>
+            <label>Previous Marks:</label>
+            <input type="number" name="previous_marks" placeholder="e.g. 75" required>
+            <label>Sleep Hours:</label>
+            <input type="number" name="sleep_hours" placeholder="e.g. 7" required>
+            <button type="submit">Predict Performance</button>
+        </form>
+    </div>
+    <div class="info-card">
+        <h2>How It Works?</h2>
+        <ul>
+            <li><b>Step 1:</b> Apni details fill karo</li>
+            <li><b>Step 2:</b> Predict button pe click karo</li>
+            <li><b>Step 3:</b> Apna predicted result dekho</li>
+            <li><b>Step 4:</b> Graph me performance analyze karo</li>
+        </ul>
+        <br>
+        <h2>Technologies Used</h2>
+        <p>Python • Flask • HTML • CSS<br>Machine Learning • Matplotlib</p>
+    </div>
+</div>
+<div class="footer">© 2026 Student Performance Prediction | Mini Project</div>
+</body>
+</html>
