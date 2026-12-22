@@ -19,17 +19,13 @@ body { background: #f0f4f8; color: #333; }
 .card { background: white; padding: 25px; border-radius: 12px; width: 260px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
 .card h3 { color: #234e70; margin: 10px 0; }
 .card p { font-size: 14px; color: #666; line-height: 1.6; }
-.main-box { display: flex; gap: 25px; max-width: 1000px; margin: 10px auto 40px; padding: 0 20px; flex-wrap: wrap; justify-content: center; }
-.form-card { background: white; padding: 30px; border-radius: 12px; width: 480px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.main-box { max-width: 1000px; margin: 10px auto 40px; padding: 0 20px; }
+.form-card { background: white; padding: 30px; border-radius: 12px; width: 480px; max-width: 100%; margin: 0 auto; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
 .form-card h2 { color: #234e70; margin-bottom: 18px; text-align: center; }
 .form-card label { font-weight: 600; font-size: 14px; }
 .form-card input { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #ddd; border-radius: 8px; font-size: 15px; }
 .form-card button { width: 100%; padding: 13px; background: #234e70; color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; font-weight: bold; }
 .form-card button:hover { background: #1a3a54; }
-.info-card { background: white; padding: 30px; border-radius: 12px; width: 380px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
-.info-card h2 { color: #234e70; margin-bottom: 15px; }
-.info-card p, .info-card li { font-size: 15px; line-height: 1.8; color: #555; }
-.info-card ul { margin-left: 18px; }
 .footer { text-align: center; padding: 20px; color: #888; font-size: 14px; }
 </style>
 </head>
@@ -70,18 +66,6 @@ body { background: #f0f4f8; color: #333; }
             <input type="number" name="sleep_hours" placeholder="e.g. 7" required>
             <button type="submit">Predict Performance</button>
         </form>
-    </div>
-    <div class="info-card">
-        <h2>How It Works?</h2>
-        <ul>
-            <li><b>Step 1:</b> Apni details fill karo</li>
-            <li><b>Step 2:</b> Predict button pe click karo</li>
-            <li><b>Step 3:</b> Apna predicted result dekho</li>
-            <li><b>Step 4:</b> Graph me performance analyze karo</li>
-        </ul>
-        <br>
-        <h2>Technologies Used</h2>
-        <p>Python • Flask • HTML • CSS<br>Machine Learning • Matplotlib</p>
     </div>
 </div>
 <div class="footer">© 2026 Student Performance Prediction | Mini Project</div>
